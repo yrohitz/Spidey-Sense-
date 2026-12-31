@@ -4,9 +4,9 @@
 
 I built this just for fun, out of curiosity and a little spare time: a tiny animated desktop companion that hangs around while you work, then quietly nudges you when it is time to take a break, study, or get something done. Built with Python and Tkinter for Windows.
 
-![Illustrative Spidey Sense preview with a minimalist task manager and an original animated spider mascot](docs/preview.svg)
+![Illustrative Spidey Sense preview with a minimalist task manager and the owner's hanging Spider-Man customization](docs/preview.svg)
 
-*Illustrative interface preview, not a screenshot from a live Windows session. This public edition ships the original Web Buddy mascot shown above.*
+*Illustrative customization preview, using artwork supplied by the project owner. The public download ships the original Web Buddy mascot; users can import their own authorized local animation.*
 
 ## What it does
 
@@ -134,7 +134,7 @@ Generate the mascot before running the tests. The automated suite checks schedul
 
 ## Artwork, dependencies & rights
 
-The mascot generator and preview in this public source tree are original generic mascot art or original interface illustration. No copyrighted character images, source clips, commercial audio, or personal reminders are included. The original sprite generator uses Pillow only when regenerating assets; Pillow is not bundled. Optional third-party voice dependencies are installed separately under their own licenses. This project is independent and unaffiliated with any entertainment or superhero franchise. Use and redistribute only imagery and audio for which you have appropriate rights.
+The mascot generator creates an original generic mascot. The interface illustration includes a user-supplied Spider-Man image as a customization example only; it is not bundled in the runnable app. Character and image rights remain with their respective holders. The downloadable app contains no third-party character images, source clips, commercial audio, or personal reminders. The original sprite generator uses Pillow only when regenerating assets; Pillow is not bundled. Optional third-party voice dependencies are installed separately under their own licenses. This project is independent and unaffiliated with any entertainment or superhero franchise. Use and redistribute only imagery and audio for which you have appropriate rights.
 
 ---
 
