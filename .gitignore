@@ -1,0 +1,29 @@
+# Local environments, bytecode and editor state
+__pycache__/
+*.py[cod]
+.venv/
+.voice-venv/
+venv/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Never commit personal reminders, local user media, or generated packages
+reminders.json
+running.lock
+animations/
+artwork/
+sound/
+*.wav
+*.mp3
+assets/reference/
+assets/private/
+*.zip
+
+# Generated mascot frames (rebuild using tools/generate_buddy.py)
+assets/buddy_loop/
