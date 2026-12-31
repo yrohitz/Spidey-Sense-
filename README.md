@@ -4,6 +4,16 @@
 
 I built this just for fun, out of curiosity and a little spare time: a tiny animated desktop companion that hangs around while you work, then quietly nudges you when it is time to take a break, study, or get something done. Built with Python and Tkinter for Windows.
 
+<p align="center">
+  <a href="https://commons.wikimedia.org/wiki/File:SDCC_2012_-_Spider-Man_(7560481778).jpg">
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/SDCC_2012_-_Spider-Man_%287560481778%29.jpg/960px-SDCC_2012_-_Spider-Man_%287560481778%29.jpg" width="420" alt="Spider-Man cosplay in a classic web-slinging pose">
+  </a>
+</p>
+
+<p align="center"><sub>Spider-Man cosplay, photographed by <a href="https://commons.wikimedia.org/wiki/File:SDCC_2012_-_Spider-Man_(7560481778).jpg">Pat Loika</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Photo for inspiration, not part of the downloadable app.</sub></p>
+
+## App preview
+
 ![Illustrative Spidey Sense preview with a minimalist task manager and an original animated spider mascot](docs/preview.svg)
 
 *Illustrative interface preview, not a screenshot from a live Windows session. This public edition ships the original Web Buddy mascot shown above.*
